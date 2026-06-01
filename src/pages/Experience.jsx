@@ -4,6 +4,29 @@ import { ScrollAnimation } from "@/components/ScrollAnimation";
 
 const experiences = [
   {
+    title: "Software Developer Intern",
+    company: "Soneri Bank Limited",
+    location: "Onsite",
+    period: "Ongoing",
+    type: "Interface design",
+    description: [
+      "Developed SYBASE UTILITY, a critical windows application .NET using AI for data management, currently LIVE IN PRODUCTION. Features include Excel upload & display with action buttons (archive, truncate, upload to DB). Streamlined data handling for Soneri Bank operations.",
+      "Implemented Bill scanning feature for auto-populating account/consumer numbers, improving branch efficiency. Resolved bugs.",
+      "Designed UI for Soneri credit card T-PIN generation."
+    ],
+  },
+  {
+    title: "Frontend Web Developer Intern",
+    company: "Elevvo",
+    location: "Remote",
+    period: "1 Month",
+    type: "Interface design",
+    description: [
+      "Designs responsive layouts that keep hierarchy and readability clear across screen sizes.",
+      "Balances visual polish with practical implementation in React and Tailwind CSS."
+    ],
+  },
+  {
     title: "Full Stack Project Builder",
     company: "Personal portfolio and web apps",
     location: "Remote",
@@ -11,7 +34,7 @@ const experiences = [
     type: "Hands-on building",
     description: [
       "Builds polished MERN applications with a focus on structure, responsiveness, and maintainable code.",
-      "Uses each project to refine UI behavior, component reuse, and API integration patterns.",
+      "Uses each project to refine UI behavior, component reuse, and API integration patterns."
     ],
   },
   {
@@ -22,21 +45,11 @@ const experiences = [
     type: "Product work",
     description: [
       "Creates AI-driven demos and utility apps that solve focused workflow problems.",
-      "Emphasizes clean interaction design so the product feels straightforward to use.",
-    ],
-  },
-  {
-    title: "Frontend UI Developer",
-    company: "Dashboards and ecommerce interfaces",
-    location: "Remote",
-    period: "Ongoing",
-    type: "Interface design",
-    description: [
-      "Designs responsive layouts that keep hierarchy and readability clear across screen sizes.",
-      "Balances visual polish with practical implementation in React and Tailwind CSS.",
+      "Emphasizes clean interaction design so the product feels straightforward to use."
     ],
   },
 ];
+
 
 const Experience = () => {
   return (

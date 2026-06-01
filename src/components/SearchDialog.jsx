@@ -15,18 +15,18 @@ const searchData = [
     path: '/about',
     keywords: ['about', 'background', 'education', 'bio', 'profile', 'muzammil', 'siddiqui', 'full stack developer', 'software engineer', 'web developer'],
   },
-  {
-    title: 'Education',
-    description: 'View my educational background',
-    path: '/education',
-    keywords: ['education', 'university', 'college', 'degree', 'school', 'board', 'computer science', 'engineering', 'graduate'],
-  },
-  {
-    title: 'Experience',
-    description: 'Check out my professional experience',
-    path: '/experience',
-    keywords: ['experience', 'work', 'career', 'jobs', 'professional', 'internships', 'projects', 'mern', 'web developer', 'full stack', 'software developer'],
-  },
+  // {
+  //   title: 'Education',
+  //   description: 'View my educational background',
+  //   path: '/education',
+  //   keywords: ['education', 'university', 'college', 'degree', 'school', 'board', 'computer science', 'engineering', 'graduate'],
+  // },
+  // {
+  //   title: 'Experience',
+  //   description: 'Check out my professional experience',
+  //   path: '/experience',
+  //   keywords: ['experience', 'work', 'career', 'jobs', 'professional', 'internships', 'projects', 'mern', 'web developer', 'full stack', 'software developer'],
+  // },
   {
     title: 'Skills',
     description: 'Explore my technical skills and expertise',
@@ -39,12 +39,12 @@ const searchData = [
     path: '/projects',
     keywords: ['projects', 'portfolio', 'work', 'examples', 'web applications', 'full stack', 'mern stack', 'react', 'node', 'ai', 'dashboard', 'ecommerce'],
   },
-  {
-    title: 'Certificates',
-    description: 'View my certifications and achievements',
-    path: '/certificates',
-    keywords: ['certificates', 'certifications', 'achievements', 'courses', 'learning', 'skills', 'professional', 'development', 'awards', 'badges'],
-  },
+  // {
+  //   title: 'Certificates',
+  //   description: 'View my certifications and achievements',
+  //   path: '/certificates',
+  //   keywords: ['certificates', 'certifications', 'achievements', 'courses', 'learning', 'skills', 'professional', 'development', 'awards', 'badges'],
+  // },
   {
     title: 'Contact',
     description: 'Get in touch with me',
